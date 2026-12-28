@@ -8,9 +8,7 @@ name: Tests
 
 on:
   push:
-    branches: [v3]
-  pull_request:
-    branches: [v3]
+    branches: ["**"]
 
 # Least privilege: every job here only reads the repo (checkout + run tests).
 # A workflow-level grant covers all jobs and overrides the permissive default token.
